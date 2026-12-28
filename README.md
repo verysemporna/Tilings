@@ -21,3 +21,9 @@ Install the APK and choose Tilings as your Home app. This standalone package has
 ## Building
 
 Extract the source ZIP and follow README.txt. The build uses JDK 21, Android SDK 34 and Eclipse ECJ. Sign local builds with your own key. Font licenses are included in the assets directory.
+
+## Contributors
+
+Verysemporna - I just prompted :3
+
+ChatGPT - Built everything
