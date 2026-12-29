@@ -6,7 +6,7 @@ An Android home screen with resizable glass tiles and two scrolling wheels for a
 
 **Version 1 · Build 1** · `launcher.tilings` · Android 8.0+
 
-[Download Tilings](./Tilings-v1.apk?raw=true) · [Source and build instructions](./Tilings-v1-source.zip?raw=true)
+[Download Tilings](https://github.com/verysemporna/Tilings/releases/download/v1/Tilings-v1.apk) · [Source and build instructions](https://github.com/verysemporna/Tilings/releases/download/v1/Tilings-v1-source.zip) · [All releases](https://github.com/verysemporna/Tilings/releases)
 
 ## Getting started
 
